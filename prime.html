@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <title>
+            Prime
+        </title>
+     <script>
+       /*function test(){
+            a=10;
+            alert(a);
+
+        }
+        function test1(){
+            alert(a);
+        }
+        */
+        function isPrime()
+        {
+            //alert("hi");
+           let n=Number(document.getElementById("no").value);
+           //alert(n);
+           g=false;
+        for(let i=2;i<=n-1;i++){
+            //alert(i);
+            if(n%i==0){
+                g=true;
+                break;
+            }
+        }
+        if(g==true){
+            alert("The number is not a prime number");
+        }else{
+             alert("The number is prime");
+        }
+       
+         
+         }
+     </script>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+             <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+             <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+     <style>
+         *{
+                background-color: black;
+                color: white;
+                
+            }
+            h1{
+         font-family: "Pacifico", cursive;
+         font-weight: 400;
+         font-style: normal;
+         font-size: 100px;
+}
+
+        
+     </style>
+     </head>                             
+    <body>
+       <center>
+        <h1>Numora</h1><br><br>
+        Number:
+        <input type="number" id="no"></center><br><br>
+       <center><input type="submit" value="Check" onclick="isPrime()" id="check"></center>
+       
+
+    </body>
+</html>

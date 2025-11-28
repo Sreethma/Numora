@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <title>
+            Fibonacci
+        </title>
+     <script>
+        function fibonacci(){
+            let n=Number(document.getElementById("fib").value);
+            let a=0,b=1;
+            let r=" ";
+            if(n<=1){
+                alert(a);
+                return;
+            }else{
+            r=a+" "+b;
+            for(let i=2;i<n;i++){
+                let c=a+b;
+                r+=""+c;
+                a=b;
+                b=c;
+            
+           
+            }
+             alert("Fibonnaci series:"+r);
+        }
+        }    
+     </script>
+     <style>
+        *{
+            background-color: black;
+            color: white;
+        }
+     </style>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+             <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+             <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+     </head>                             
+    <body>
+       <center>
+        <h1>Numora</h1><br><br>
+        Number:
+        <input type="number" id="fib"></center><br><br>
+       <center><input type="submit" value="Check" onclick="fibonacci()" id="check"></center>
+    </body>
+</html>

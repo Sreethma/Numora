@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title>
+            Armstrong
+        </title>
+        <script>
+              function isArmstrong(){
+                 num=(document.getElementById("arm").value);
+                 sum=0;
+                 power=num.length;
+             for( i=0;i<num.length;i++){
+                 digit=num[i];
+                sum+=Math.pow(Number(digit),power);
+                }
+                if(sum==num){
+                    alert("This is an Armstrong");
+                }else{
+                    alert("This is not an Armstong"); 
+                }
+              }
+        </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+             <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+             <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+        </head>
+        <style>
+             *{
+                background-color: black;
+                color: white;
+                
+            }
+            h1{
+         font-family: "Pacifico", cursive;
+         font-weight: 400;
+         font-style: normal;
+         font-size: 100px;
+}
+        </style>
+        <body>
+        <center>
+        <h1>Numora</h1><br><br>
+         Number:
+        <input type="number" id="arm"></center><br><br>
+       <center><input type="submit" value="Check" onclick="isArmstrong()" id="check"></center>
+        </body>
+        </html>

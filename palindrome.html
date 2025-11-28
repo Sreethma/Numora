@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <title>
+            Palindrome
+        </title>
+     <script>
+        function palindrome(){
+            str=document.getElementById("no").value;
+             rev=str.split("").reverse(" ").join("");
+            if(str==rev){
+                alert("This is palindrome");
+            }else{
+                alert("This is not palindrome");
+            }
+            
+        }
+     </script>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+             <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+             <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+     <style>
+         *{
+                background-color: black;
+                color: white;
+                
+            }
+            h1{
+         font-family: "Pacifico", cursive;
+         font-weight: 400;
+         font-style: normal;
+         font-size: 100px;
+            }
+     </style>
+     </head>                             
+    <body>
+       <center>
+        <h1>Numora</h1><br><br>
+        Number:
+        <input type="number" id="no"></center><br><br>
+       <center><input type="submit" value="Check" onclick="palindrome()" id="check"></center>
+    </body>
+</html>
